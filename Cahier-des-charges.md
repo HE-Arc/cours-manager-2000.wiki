@@ -5,7 +5,7 @@ Notre application web permettra aux étudiants de s'abonner aux cours préalable
  - CRUD pour la secrétaire sur les modules
  - Possibilité pour un étudiant de s'abonner à un cours
  - Génération automatique de la grille horaire (basée sur les cours choisis)
- - CRUD pour les étudiants sur les notes
+ - CRUD pour les étudiants sur leurs notes
  - Calcul des moyennes des différentes matières
 
 ## Objectifs secondaires
