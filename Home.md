@@ -1,4 +1,4 @@
-# Membres
+### Membres
 - Titus Abele
 - Vincent Jeannin
 - Théo Vuilliomenet
