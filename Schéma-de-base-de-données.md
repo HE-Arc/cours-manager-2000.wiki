@@ -1,5 +1,3 @@
-![schema_db](https://user-images.githubusercontent.com/114073517/198028710-db979e33-9104-4036-9b8e-582260caf10d.png)
+![schema_db](https://user-images.githubusercontent.com/48490315/208667334-7d0eda40-b599-4e5c-bd85-c9631e88629b.png)
 
-PDF file : [database.pdf](https://github.com/HE-Arc/cours-manager-2000/files/9869505/database.pdf) (last updated 26.10.2022)
-
-
+PDF file : [database.pdf](https://github.com/HE-Arc/cours-manager-2000/files/10268338/database.pdf) (last updated 20.12.2022)
