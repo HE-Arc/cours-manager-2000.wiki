@@ -11,3 +11,7 @@
 - [Schéma des routes](Schéma-des-routes)
 - [Use Case](Use-Case)
 - [Maquettes](Maquettes)
+
+# Présentation
+ - slides : [cours-manager-2000_slides.pdf](https://github.com/HE-Arc/cours-manager-2000/files/10279347/cours-manager-2000_slides.pdf)
+
